@@ -77,6 +77,10 @@
 30. [Archive.ph](https://archive.ph) — حفظ صفحات الويب
 31. [SimilarSites](https://www.similarsites.com) — العثور على مواقع مشابهة
 
+### بيانات الحساب والخصوصية
+
+- [الوصول إلى بيانات حسابك في X](https://help.x.com/ar/managing-your-account/accessing-your-x-data) — دليل رسمي لطلب نسخة من بيانات الحساب وتنزيلها وإدارة بياناتها
+
 ### الموسيقى والصوت والترفيه
 
 32. [Radio Garden](https://radio.garden) — اكتشاف محطات إذاعية
